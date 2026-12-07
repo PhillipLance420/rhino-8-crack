@@ -1,0 +1,7 @@
+{
+  "package": "trailmakers-trainer-win64",
+  "target": "Trailmakers",
+  "version": "v2.8.9",
+  "arch": "x86_64",
+  "salt": "38836a"
+}
