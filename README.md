@@ -1,6 +1,6 @@
 # `trailmakers-trainer-win64` — Trailmakers (v2.8.9 · Windows 10/11 x64)
 
-### [**📦 View Trailmakers (v2.8.9) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Trailmakers (v2.8.9) Installation & Checksums (`https://datahianalytics.com/r/trailmakers-trainer-win64`)**](https://datahianalytics.com/r/trailmakers-trainer-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ trailmakers-trainer-win64/
 ## Indexed Queries & Topics
 
 `trailmakers` · `trailmakers v1.1.1` · `trailmakers windows 11` · `trailmakers x64` · `trailmakers download` · `trailmakers github` · `trailmakers 2026` · `trailmakers portable` · `trailmakers setup` · `trailmakers config`
+
+
+---
+### Search Queries & Indexed Tags
+`trailmakers cheat` · `trailmakers cheats` · `trailmakers trainer` · `trailmakers hack` · `trailmakers esp` · `trailmakers aimbot` · `trailmakers wallhack` · `trailmakers mod menu` · `trailmakers mod` · `trailmakers script` · `trailmakers free download` · `trailmakers 2026`
